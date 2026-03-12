@@ -579,12 +579,3 @@ curl -X POST http://localhost:4000/identity/authenticate \
 curl -X DELETE "http://localhost:4000/identity/<DID>" \
   -H "Accept: application/json"
 ```
-
----
-
-## Notes and possible extensions
-
-- Persist identities and challenges in a real database / cache.
-- Replace Ed25519 with BabyJubJub keys and signatures directly from Polygon ID KMS for end-to-end protocol compliance.
-- Expose additional Polygon ID flows (credential issuance, zk-proof generation) using the same layered architecture.
-
